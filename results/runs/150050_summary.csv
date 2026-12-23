@@ -1,0 +1,7 @@
+slot,item,decision,score,colour,length_mm,pose,outcome
+1,2,good,0.815,clean,39,standing,dry run: would go to GOOD box
+2,1,bad,0.821,blue,78,lying,dry run: would go to BAD box
+2,4,bad,0.939,foreign,50,standing,dry run: would go to BAD box
+3,3,bad,0.888,blue,28,lying,dry run: would go to BAD box
+5,5,good,0.684,clean,50,standing,dry run: would go to GOOD box
+6,6,good,0.816,clean,43,standing,dry run: would go to GOOD box

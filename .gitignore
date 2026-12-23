@@ -1,0 +1,17 @@
+# secrets and local environment
+.env
+.venv/
+__pycache__/
+.DS_Store
+
+# raw capture data, kept out of the repo
+/data/
+
+# written by the scripts at run time
+sorter/sort_log*.csv
+sorter/sort_notes.txt
+sorter/runs/
+sorter/snaps/
+sorter/scored/
+sorter/h2h_results.csv
+sorter/show_state.json

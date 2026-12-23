@@ -1,0 +1,79 @@
+[
+ {
+  "id": 1,
+  "slot": 1,
+  "len": 49,
+  "pose": "standing",
+  "colour": "clean",
+  "A": 1.0,
+  "A_dec": "BAD",
+  "B": 0.731,
+  "B_dec": "GOOD"
+ },
+ {
+  "id": 2,
+  "slot": 2,
+  "len": 48,
+  "pose": "standing",
+  "colour": "foreign",
+  "A": 1.0,
+  "A_dec": "BAD",
+  "B": 1.0,
+  "B_dec": "BAD"
+ },
+ {
+  "id": 3,
+  "slot": 3,
+  "len": 62,
+  "pose": "standing",
+  "colour": "clean",
+  "A": 1.0,
+  "A_dec": "BAD",
+  "B": 0.942,
+  "B_dec": "GOOD"
+ },
+ {
+  "id": 4,
+  "slot": 4,
+  "len": 84,
+  "pose": "lying",
+  "colour": "blue",
+  "A": 0.807,
+  "A_dec": "BAD",
+  "B": 0.746,
+  "B_dec": "BAD"
+ },
+ {
+  "id": 5,
+  "slot": 5,
+  "len": 30,
+  "pose": "lying",
+  "colour": "clean",
+  "A": 0.464,
+  "A_dec": "GOOD",
+  "B": 0.41,
+  "B_dec": "GOOD"
+ },
+ {
+  "id": 6,
+  "slot": 6,
+  "len": 19,
+  "pose": "standing",
+  "colour": "clean",
+  "A": 0.948,
+  "A_dec": "BAD",
+  "B": 0.553,
+  "B_dec": "GOOD"
+ },
+ {
+  "id": 7,
+  "slot": 6,
+  "len": 23,
+  "pose": "standing",
+  "colour": "clean",
+  "A": 1.0,
+  "A_dec": "BAD",
+  "B": 0.823,
+  "B_dec": "GOOD"
+ }
+]

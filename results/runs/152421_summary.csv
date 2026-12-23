@@ -1,0 +1,8 @@
+slot,item,decision,score,colour,length_mm,pose,outcome
+1,1,good,0.936,clean,70,standing,picked -> GOOD box
+2,2,bad,0.794,blue,83,lying,pending
+2,4,bad,0.939,clean,24,lying,left: thin flat part
+3,3,good,0.725,clean,93,lying,picked -> GOOD box
+4,5,bad,0.960,blue,28,standing,pending
+5,7,good,0.523,clean,31,lying,picked -> GOOD box
+6,6,good,0.566,clean,64,standing,picked -> GOOD box

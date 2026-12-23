@@ -1,0 +1,4 @@
+viam-sdk==0.85.2
+numpy==2.5.4
+pillow==13.0.0
+certifi==2026.10.23

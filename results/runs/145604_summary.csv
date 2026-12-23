@@ -1,0 +1,8 @@
+slot,item,decision,score,colour,length_mm,pose,outcome
+1,2,hold,0.631,clean,54,standing,left: hold (no hold pose)
+2,3,good,0.497,clean,31,lying,picked -> GOOD box
+3,1,good,0.685,clean,21,lying,left: too close to another object
+3,4,bad,0.609,blue,28,lying,picked -> BAD box
+4,5,hold,0.523,clean,65,standing,left: hold (no hold pose)
+5,6,hold,0.726,clean,39,standing,left: hold (no hold pose)
+6,7,hold,0.972,clean,56,standing,left: hold (no hold pose)
