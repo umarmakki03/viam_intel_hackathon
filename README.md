@@ -1,6 +1,6 @@
 # Fastener Defect Sorting Arm
 
-A robot arm that inspects fasteners on a table, decides which ones are defective, and sorts them into a good box and a reject box. Built in two days at the Viam x Intel hackathon in New York (November 13 to 14, 2026), Track 3: *Spot it, sort it*.
+A robot arm that inspects fasteners on a table, decides which ones are defective, and sorts them into a good box and a reject box. Built in two days by Team Huskies at the Viam x Intel hackathon in New York (November 13 to 14, 2026), Track 3: *Spot it, sort it*.
 
 It runs on an xArm6 driven through [Viam](https://www.viam.com), with a RealSense depth camera on the wrist and a PatchCore anomaly model served by OpenVINO on an Intel Arc iGPU.
 
@@ -125,4 +125,4 @@ If the connection fails with a certificate error on macOS, put `SSL_CERT_FILE=$(
 
 ## Credits
 
-Built by Umar Hassan Makki Mohammed at the Viam x Intel hackathon, New York, November 2026.
+Built by Umar Hassan Makki Mohammed as part of Team Huskies at the Viam x Intel hackathon, New York, November 2026.
