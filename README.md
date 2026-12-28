@@ -124,4 +124,5 @@ cd sorter
 If the connection fails with a certificate error on macOS, put `SSL_CERT_FILE=$(../.venv/bin/python -c "import certifi; print(certifi.where())")` in front of the command. The full checklist for a judged run is in [docs/runbook.md](docs/runbook.md).
 
 ## Credits
-Team Huskies at the Viam x Intel hackathon, New York, November 2026.
+Team Huskies at the Viam x Intel hackathon, New York, November 2026. 
+![Team Huskies: Kavinn, Umar, Jay, Sania](results/runs/TeamHuskie.jpeg)
